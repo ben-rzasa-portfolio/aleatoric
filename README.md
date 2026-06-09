@@ -10,8 +10,8 @@ randomly chosen structure, chord loops, key, and tempo
 The program picked a random song structure from three options (`AABB/CC`, 
 `ABAB/CD`, `AB/CDDD`), assigned a distinct chord loop from a pool of ten to each 
 unique line label, chose a random key in A3–A4, and chose a tempo between 80 and 
-160 BPM. Melody was generated as eighth notes — 80% chance of a chord tone, 20% 
-chance of any major scale note — rendered as sawtooth waves with a short 
+160 BPM. Melody was generated as eighth notes, 80% chance of a chord tone, 20% 
+chance of any major scale note, rendered as sawtooth waves with a short 
 attack/release envelope. A bass track (whole-note chord root two octaves down) 
 was implemented as the `--bass` bonus
 
